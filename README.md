@@ -22,7 +22,7 @@ Seed: `numpy.random.SeedSequence([20261128, n, layout_index])` per layout. Costs
 runtimes depend on hardware. The notebook stops if any validation gate fails.
 
 ## Citation
-See `CITATION.cff`. Replace the DOI below once the archive is published.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24818645.svg)](https://doi.org/10.5281/zenodo.24818645)
 
 ## Replication
 `results/replication/` holds a second complete run (separate process, same VM). All costs, explored nodes, scanned cells, turns and
@@ -30,3 +30,12 @@ peak allocations are identical to the first run; runtimes were 3-6% lower; the s
 
 ## Public maps
 `public_maps_only.ipynb` runs the six planners on four MovingAI warehouse maps (30 pairs each). Results from a Google Colab run are in `results/public_maps/`.
+## DOI and Citation
+
+This research software is archived on Zenodo.
+
+**Concept DOI:** https://doi.org/10.5281/zenodo.24818645
+
+**Version 1.0.0 DOI:** https://doi.org/10.5281/zenodo.24818646
+
+Please cite this software when using the benchmark.
