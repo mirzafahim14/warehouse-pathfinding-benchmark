@@ -1,0 +1,19 @@
+{
+ "TableS1.tex": "1da814ac047f564194a3d7a47e1cc3549ce94dff987b372096dace52c577a2aa",
+ "anyangle_reference_raw.csv": "d7a11b6b65f16e87fa4423708b7ee4b997e2aac91a85b0563aa3952846e601c5",
+ "bootstrap_cis.csv": "08d69fab8e2b9210aca592159ca831d550e3b97b7a60f664950dec3eefec2a37",
+ "environment.json": "57c35e3571da5d3979def82b9993460e8cdc269544c9f962fbceedff642e711f",
+ "gates.json": "cd0587166ce0b31812ffa32385b408a637c2387d0cee32871c3c0ca7079cfa05",
+ "generation_log.json": "079c79ca4122ca58eb744e47f9bfb66e860a575c708bbe1a1e809570e8e2d353",
+ "greedy_optimal_share.csv": "5d4fc50c29b5845770b4f21040d80d89533eefeb522c1f9b0d5e1574a95d001a",
+ "grids.npz": "904a4a66a58f36dbb92caa5dbaecc5e537eaef8fc017ee402d14f8bf6d619b33",
+ "instance_results.csv": "bae936582a385518189ef9b4ce59555408307f304797c24c628c907e1e2ddc1a",
+ "legacy_los_effect.csv": "0822cba69191e4ae1e6a181439e93857a3df6422a8cbec7284cf56cfec9ff5d9",
+ "los_validation.csv": "e23cb7ac4d710d15baee94fcc7959bb7bb2c6ee59a0667b1e8ae52b25621295b",
+ "paper_snippets.tex": "6aa14f6ac4213f909cdbf48dddd125a3c2dce8db6f84a7aec8c0de98a6a858cd",
+ "profile_los.csv": "63c555cde9075b7941517ca8e3ef8845520adb5eb011c5344a6433d862fc26fa",
+ "table_S1_all_tests.csv": "c7c520a37d8bf52a02ee36564781ea490d77bfea44e6878b8a2d3947ab550b90",
+ "table_anyangle_gap.csv": "fe5d0f194894d43959bc604b7ba6175d4e4e9d39053ae60935b754e7f939a8a8",
+ "table_legacy_los.csv": "05fb22da643564f9f5f84f70f99f111e1f5714b53d8132c0f60cc51399197839",
+ "table_main.csv": "1a695b203ee04cff2fa720d385ad9e900fce7211a47e356b8b938ae6e1257ffe"
+}

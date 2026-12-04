@@ -1,0 +1,9 @@
+[
+ "layout n=100 idx=2: density band 0.22-0.27 not hit in 400 attempts; used closest 0.211",
+ "layout n=200 idx=2: density band 0.22-0.27 not hit in 400 attempts; used closest 0.214",
+ "layout n=200 idx=5: density band 0.22-0.27 not hit in 400 attempts; used closest 0.220",
+ "layout n=200 idx=8: density band 0.22-0.27 not hit in 400 attempts; used closest 0.219",
+ "layout n=200 idx=11: density band 0.22-0.27 not hit in 400 attempts; used closest 0.212",
+ "layout n=200 idx=14: density band 0.22-0.27 not hit in 400 attempts; used closest 0.218",
+ "layout n=200 idx=17: density band 0.22-0.27 not hit in 400 attempts; used closest 0.217"
+]

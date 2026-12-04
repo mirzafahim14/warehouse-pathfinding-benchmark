@@ -1,0 +1,11 @@
+{
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "pandas": "3.0.5",
+ "os": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+ "threads": 2,
+ "ram_gb": 7.8,
+ "seed": 20261128
+}

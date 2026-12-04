@@ -1,0 +1,1 @@
+{"edge_cases": [["start==goal", true], ["adjacent", true], ["diagonal adjacent", true], ["straight line", true], ["open diagonal", true], ["wall with gap", true], ["squeeze (no corner cutting)", true], ["goal in corner", true], ["blocked goal", true], ["no path", true], ["one-cell-wide corridor", true]], "solver_fail": 0, "jps_fail": 0, "los_maps": 400}
